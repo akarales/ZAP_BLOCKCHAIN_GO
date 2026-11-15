@@ -79,3 +79,9 @@ coordinating infrastructure.
 ## License
 
 Same as the main ZAP_BLOCKCHAIN project.
+
+## The Zap ecosystem
+
+This project is part of the Zap ecosystem by ZapAGI Inc. Every product,
+what it is and its status: [ECOSYSTEM.md](ECOSYSTEM.md) (a copy of the
+source in `ZAP_AGI_OPS`; edit it there), and https://zapagi.com/ecosystem.
